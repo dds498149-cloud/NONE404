@@ -49,15 +49,9 @@ export default function HomeRoute() {
             衆生は、無始の昔から生死の長い夜を輪廻転生し、苦しみの根本を知らない。
           </p>
 
-          <button
-            type="button"
-            onClick={toggleSong}
-            aria-pressed={isPlaying}
-            className="mt-1 w-fit cursor-pointer text-[15px] text-black underline"
-            style={{ fontWeight: 274 }}
-          >
+          <span className="mt-1 w-fit text-[15px] text-black underline" style={{ fontWeight: 274 }}>
             ASK
-          </button>
+          </span>
           <audio
             ref={audioRef}
             src={songSrc}
@@ -81,9 +75,14 @@ export default function HomeRoute() {
             <p className="font-medium text-black">㈣ 측석에 결속된 소녀 有</p>
           </div>
 
-          <p className="mt-auto self-end pt-4 text-xs leading-normal text-black">
+          <button
+            type="button"
+            onClick={toggleSong}
+            aria-pressed={isPlaying}
+            className="mt-auto cursor-pointer self-end pt-4 text-xs leading-normal text-black"
+          >
             百花繚亂
-          </p>
+          </button>
         </div>
       </article>
     </main>

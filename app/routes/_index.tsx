@@ -37,7 +37,7 @@ export default function HomeRoute() {
           alt=""
           className="fade-in-left w-[37.6%] shrink-0 object-cover"
         />
-        <div className="flex min-w-0 flex-1 flex-col pl-3">
+        <div className="fade-in flex min-w-0 flex-1 flex-col pl-3">
           <h1 className="h-10 text-black">
             <span className="text-[40px] font-semibold leading-none">D</span>
             <span className="text-[36px] font-semibold leading-none"> </span>

@@ -1,3 +1,5 @@
+import { useRef, useState } from "react";
+
 import { APP_TITLE } from "@/lib/app-config";
 
 export function meta() {
@@ -8,8 +10,22 @@ export function meta() {
 }
 
 const fontFamily = 'SF Pro, -apple-system, Roboto, Helvetica, sans-serif';
+const songSrc = "/song.mp3";
 
 export default function HomeRoute() {
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  function toggleSong() {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (audio.paused) {
+      audio.play().catch(() => setIsPlaying(false));
+    } else {
+      audio.pause();
+    }
+  }
+
   return (
     <main
       className="flex min-h-screen w-full items-center justify-center bg-white p-6"
@@ -32,13 +48,23 @@ export default function HomeRoute() {
             衆生は、無始の昔から生死の長い夜を輪廻転生し、苦しみの根本を知らない。
           </p>
 
-          <a
-            href="#"
-            className="mt-1 w-fit text-[15px] font-normal text-black underline"
+          <button
+            type="button"
+            onClick={toggleSong}
+            aria-pressed={isPlaying}
+            className="mt-1 w-fit cursor-pointer text-[15px] text-black underline"
             style={{ fontWeight: 274 }}
           >
             ASK
-          </a>
+          </button>
+          <audio
+            ref={audioRef}
+            src={songSrc}
+            loop
+            preload="none"
+            onPlay={() => setIsPlaying(true)}
+            onPause={() => setIsPlaying(false)}
+          />
 
           <div className="mt-2 h-px w-full bg-black" />
 

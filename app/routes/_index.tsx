@@ -10,7 +10,8 @@ export function meta() {
 }
 
 const fontFamily = 'SF Pro, -apple-system, Roboto, Helvetica, sans-serif';
-const songSrc = "/song.mp3";
+const songSrc =
+  "https://cdn.builder.io/o/assets%2Fa4450d4554c54466bac0acd9d365e051%2F57d1dbc630e047b299e71bc324820418?alt=media&token=42fae8c6-6249-4928-9e87-3ac951b0e0de&apiKey=a4450d4554c54466bac0acd9d365e051";
 
 export default function HomeRoute() {
   const audioRef = useRef<HTMLAudioElement>(null);

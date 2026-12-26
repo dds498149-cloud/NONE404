@@ -35,7 +35,7 @@ export default function HomeRoute() {
         <img
           src="https://api.builder.io/api/v1/image/assets/TEMP/93128354353134caf89f7d314822c544689c9617?width=342"
           alt=""
-          className="w-[37.6%] shrink-0 object-cover"
+          className="fade-in-left w-[37.6%] shrink-0 object-cover"
         />
         <div className="flex min-w-0 flex-1 flex-col pl-3">
           <h1 className="h-10 text-black">

@@ -7,11 +7,58 @@ export function meta() {
   ];
 }
 
+const fontFamily = 'SF Pro, -apple-system, Roboto, Helvetica, sans-serif';
+
 export default function HomeRoute() {
   return (
-    <div className="flex h-full min-h-0 flex-1 items-center justify-center bg-background">
-      {/* TODO: FUSION_GENERATION_APP_PLACEHOLDER replace everything here with the actual app! */}
-      <p className="text-sm text-muted-foreground">Your app here</p>
-    </div>
+    <main
+      className="flex min-h-screen w-full items-center justify-center bg-white p-6"
+      style={{ fontFamily }}
+    >
+      <article className="flex w-full max-w-[455px] items-stretch text-black">
+        <img
+          src="https://api.builder.io/api/v1/image/assets/TEMP/93128354353134caf89f7d314822c544689c9617?width=342"
+          alt=""
+          className="w-[37.6%] shrink-0 object-cover"
+        />
+        <div className="flex min-w-0 flex-1 flex-col pl-3">
+          <h1 className="h-10 text-black">
+            <span className="text-[40px] font-semibold leading-none">D</span>
+            <span className="text-[36px] font-semibold leading-none"> </span>
+            <span className="text-base font-semibold leading-none">外 다희</span>
+          </h1>
+
+          <p className="mt-1 text-sm leading-normal">
+            衆生は、無始の昔から生死の長い夜を輪廻転生し、苦しみの根本を知らない。
+          </p>
+
+          <a
+            href="#"
+            className="mt-1 w-fit text-[15px] font-normal text-black underline"
+            style={{ fontWeight: 274 }}
+          >
+            ASK
+          </a>
+
+          <div className="mt-2 h-px w-full bg-black" />
+
+          <div className="mt-[11px] text-[15px] leading-normal">
+            <p className="font-medium text-black">
+              ㈠ 성인 여성 ㈡ OC X OC
+              <br />
+              ㈢ 유입 제한 명단 有
+            </p>
+            <p className="text-[10px] text-[#A3A3A3]">
+              ⁺ 고유림 안수호 김탄 성준수 한유진 김유연
+            </p>
+            <p className="font-medium text-black">㈣ 측석에 결속된 소녀 有</p>
+          </div>
+
+          <p className="mt-auto self-end pt-4 text-xs leading-normal text-black">
+            百花繚亂
+          </p>
+        </div>
+      </article>
+    </main>
   );
 }

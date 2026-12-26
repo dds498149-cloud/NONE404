@@ -38,14 +38,14 @@ visual direction — read and preserve them on every subsequent build; do not
 re-derive a new direction. The first UI pass must fill these fields in as
 part of that build, not leave them as an empty template.
 
-- Product mode: `operate` | `read` | `persuade` | `experience`
-- Audience and cadence:
-- Visual world (name + the feeling it creates):
-- Palette family + neutral undertone:
-- Type treatment:
-- Composition:
-- Shape language:
-- Anti-references (defaults this app must not drift toward):
+- Product mode: `experience`, reproducing a supplied Figma frame (Group 2)
+- Audience and cadence: single-screen visitors; no account, no agent
+- Visual world (name + the feeling it creates): Monochrome editorial poster card; stark, print-like, quiet
+- Palette family + neutral undertone: Pure black on white, with #A3A3A3 secondary text; neutral, no accent
+- Type treatment: SF Pro (system fallbacks); 40px semibold "D" lead, 14-15px body, 10px grey credits, underlined "ASK" link
+- Composition: Image column at 37.6% of the card width on the left; text column offset 12px from the image, with a hairline rule and the small caption pinned bottom-right
+- Shape language: Square corners, no shadows, no radii
+- Anti-references (defaults this app must not drift toward): gradients, rounded SaaS cards, accent colours, drop shadows, extra decoration
 
 ## Agent-Native is structural, not visual
 

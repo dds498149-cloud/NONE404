@@ -11,7 +11,7 @@ export function meta() {
 
 const fontFamily = 'SF Pro, -apple-system, Roboto, Helvetica, sans-serif';
 const songSrc =
-  "https://cdn.builder.io/o/assets%2Fa4450d4554c54466bac0acd9d365e051%2F57d1dbc630e047b299e71bc324820418?alt=media&token=42fae8c6-6249-4928-9e87-3ac951b0e0de&apiKey=a4450d4554c54466bac0acd9d365e051";
+  "https://cdn.builder.io/o/assets%2Fa4450d4554c54466bac0acd9d365e051%2F5d44624293da49e1b267fab619a729c9?alt=media&token=b5473fe9-86f1-4bdc-906b-e8992501fa13&apiKey=a4450d4554c54466bac0acd9d365e051";
 
 export default function HomeRoute() {
   const audioRef = useRef<HTMLAudioElement>(null);

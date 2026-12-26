@@ -87,7 +87,7 @@ export default function HomeRoute() {
             aria-pressed={isPlaying}
             className="mt-auto cursor-pointer self-end pt-4 text-xs leading-normal text-black"
           >
-            百花繚亂
+            MUSIC
           </button>
         </div>
       </article>

@@ -49,9 +49,15 @@ export default function HomeRoute() {
             衆生は、無始の昔から生死の長い夜を輪廻転生し、苦しみの根本を知らない。
           </p>
 
-          <span className="mt-1 w-fit text-[15px] text-black underline" style={{ fontWeight: 274 }}>
+          <a
+            href="https://asked.kr/profile/wuac"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 w-fit text-[15px] text-black"
+            style={{ fontWeight: 274 }}
+          >
             ASK
-          </span>
+          </a>
           <audio
             ref={audioRef}
             src={songSrc}
